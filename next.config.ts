@@ -24,6 +24,11 @@ const nextConfig: NextConfig = {
         destination: '/es/valuation',
         permanent: true,
       },
+      {
+        source: '/es/academy',
+        destination: 'https://www.agelessence.com/',
+        permanent: false,
+      },
     ];
   },
 };
